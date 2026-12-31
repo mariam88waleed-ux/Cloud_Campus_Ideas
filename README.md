@@ -2,7 +2,7 @@
 
 **Student:** Mariam Waleed Mohamed  
 **Seat Number:** 29690  
-**GitHub username:** [Add your GitHub username]
+**GitHub username:** [mariam88waleed-ux]
 
 ## Problem
 University students often receive lecture slides, notes, and reference materials through different channels. This can make it difficult to find the latest version of a file and keep course resources organised.
